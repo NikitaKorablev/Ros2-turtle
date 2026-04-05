@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 import rclpy
 from rclpy.node import Node
@@ -16,13 +15,13 @@ class TurtleMover(Node):
  
     def move(self):
         msg = Twist()
-        msg.linear.x = 2.0
-        msg.angular.z = 1.2 * math.sin(0.5 * self.t)
+    
+        msg.linear.x = 0.5 + 0.1 * self.t 
+        msg.angular.z = 1.0 
 
         self.pub.publish(msg)
-
-        self.t = (self.t + self.dt) % (2 * math.pi * 4)
-        self.get_logger().info('Moving turtle!')
+        self.t += self.dt
+        self.get_logger().info('Expanding Spiral')
 
 def main(args=None):
     rclpy.init(args=args)
