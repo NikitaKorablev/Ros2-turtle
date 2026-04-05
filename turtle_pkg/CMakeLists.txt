@@ -21,8 +21,8 @@ ament_export_dependencies(rosidl_default_runtime)
 install(PROGRAMS
   turtle_pkg/pose_listener.py
   turtle_pkg/turtle_mover.py
-#  turtle_pkg/spawn_client.py
-#  turtle_pkg/spawn_server.py
+  turtle_pkg/spawn_client.py
+  turtle_pkg/spawn_server.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
