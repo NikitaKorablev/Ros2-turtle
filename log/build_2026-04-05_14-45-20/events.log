@@ -1,0 +1,45 @@
+[0.000000] (-) TimerEvent: {}
+[0.000224] (turtle_pkg) JobQueued: {'identifier': 'turtle_pkg', 'dependencies': OrderedDict()}
+[0.000763] (turtle_pkg) JobStarted: {'identifier': 'turtle_pkg'}
+[0.014276] (turtle_pkg) JobProgress: {'identifier': 'turtle_pkg', 'progress': 'cmake'}
+[0.017349] (turtle_pkg) Command: {'cmd': ['/usr/bin/cmake', '/root/repos/Ros2-turtle/turtle_pkg', '-DCMAKE_INSTALL_PREFIX=/root/repos/Ros2-turtle/install/turtle_pkg'], 'cwd': '/root/repos/Ros2-turtle/build/turtle_pkg', 'env': OrderedDict({'HOSTNAME': 'docker-desktop', 'GIT_ASKPASS': '/root/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'BROWSER': '/root/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/browser.sh', 'HOME': '/root', 'TERM_PROGRAM_VERSION': '1.114.0', 'VSCODE_IPC_HOOK_CLI': '/tmp/vscode-ipc-c19eca00-533d-4343-bb68-3893f5a91c20.sock', 'VSCODE_GIT_ASKPASS_MAIN': '/root/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/root/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'COLORTERM': 'truecolor', 'REMOTE_CONTAINERS': 'true', 'ROS_DISTRO': 'jazzy', 'REMOTE_CONTAINERS_IPC': '/tmp/vscode-remote-containers-ipc-334d2c21-5611-4b22-8c71-d6b0b46bfcfd.sock', '_': '/usr/bin/colcon', 'TERM': 'xterm-256color', 'PATH': '/root/.vscode-server/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'REMOTE_CONTAINERS_SOCKETS': '["/root/.gnupg/S.gpg-agent","/root/.gnupg/S.keyboxd"]', 'DISPLAY': '192.168.176.1:0.0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/tmp/vscode-git-fbf810d5f9.sock', 'TERM_PROGRAM': 'vscode', 'SHELL': '/bin/bash', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/root/repos/Ros2-turtle/build/turtle_pkg', 'LC_ALL': 'C.UTF-8', 'COLCON': '1'}), 'shell': False}
+[0.099762] (-) TimerEvent: {}
+[0.200212] (-) TimerEvent: {}
+[0.278677] (turtle_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.300386] (-) TimerEvent: {}
+[0.400837] (-) TimerEvent: {}
+[0.409219] (turtle_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.438039] (turtle_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.500981] (-) TimerEvent: {}
+[0.564007] (turtle_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.569955] (turtle_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.571100] (turtle_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.571976] (turtle_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.583866] (turtle_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.601193] (-) TimerEvent: {}
+[0.697382] (turtle_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.701315] (-) TimerEvent: {}
+[0.703419] (turtle_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.703721] (turtle_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.704150] (turtle_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.728814] (turtle_pkg) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:9 (find_package):\n'}
+[0.729269] (turtle_pkg) StderrLine: {'line': b'  By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project\n'}
+[0.729344] (turtle_pkg) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[0.729460] (turtle_pkg) StderrLine: {'line': b'  "ament_cmake", but CMake did not find one.\n'}
+[0.729510] (turtle_pkg) StderrLine: {'line': b'\n'}
+[0.729583] (turtle_pkg) StderrLine: {'line': b'  Could not find a package configuration file provided by "ament_cmake" with\n'}
+[0.729633] (turtle_pkg) StderrLine: {'line': b'  any of the following names:\n'}
+[0.729672] (turtle_pkg) StderrLine: {'line': b'\n'}
+[0.729709] (turtle_pkg) StderrLine: {'line': b'    ament_cmakeConfig.cmake\n'}
+[0.729745] (turtle_pkg) StderrLine: {'line': b'    ament_cmake-config.cmake\n'}
+[0.729781] (turtle_pkg) StderrLine: {'line': b'\n'}
+[0.729815] (turtle_pkg) StderrLine: {'line': b'  Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set\n'}
+[0.729850] (turtle_pkg) StderrLine: {'line': b'  "ament_cmake_DIR" to a directory containing one of the above files.  If\n'}
+[0.729884] (turtle_pkg) StderrLine: {'line': b'  "ament_cmake" provides a separate development package or SDK, be sure it\n'}
+[0.729918] (turtle_pkg) StderrLine: {'line': b'  has been installed.\n'}
+[0.729951] (turtle_pkg) StderrLine: {'line': b'\n'}
+[0.729984] (turtle_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[0.730018] (turtle_pkg) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.738069] (turtle_pkg) CommandEnded: {'returncode': 1}
+[0.770079] (turtle_pkg) JobEnded: {'identifier': 'turtle_pkg', 'rc': 1}
+[0.781111] (-) EventReactorShutdown: {}

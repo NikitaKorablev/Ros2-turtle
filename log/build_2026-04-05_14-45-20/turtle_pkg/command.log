@@ -1,0 +1,2 @@
+Invoking command in '/root/repos/Ros2-turtle/build/turtle_pkg': /usr/bin/cmake /root/repos/Ros2-turtle/turtle_pkg -DCMAKE_INSTALL_PREFIX=/root/repos/Ros2-turtle/install/turtle_pkg
+Invoked command in '/root/repos/Ros2-turtle/build/turtle_pkg' returned '1': /usr/bin/cmake /root/repos/Ros2-turtle/turtle_pkg -DCMAKE_INSTALL_PREFIX=/root/repos/Ros2-turtle/install/turtle_pkg

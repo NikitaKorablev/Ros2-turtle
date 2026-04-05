@@ -1,0 +1,11 @@
+{
+  "package_name": "turtle_pkg",
+  "output_dir": "/root/repos/Ros2-turtle/build/turtle_pkg/rosidl_generator_type_description/turtle_pkg",
+  "idl_tuples": [
+    "/root/repos/Ros2-turtle/build/turtle_pkg/rosidl_adapter/turtle_pkg:srv/SpawnTurtle.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}
