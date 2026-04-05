@@ -1,6 +1,0 @@
-Invoking command in '/root/repos/Ros2-turtle/build/turtle_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/repos/Ros2-turtle/turtle_pkg -DCMAKE_INSTALL_PREFIX=/root/repos/Ros2-turtle/install/turtle_pkg
-Invoked command in '/root/repos/Ros2-turtle/build/turtle_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/repos/Ros2-turtle/turtle_pkg -DCMAKE_INSTALL_PREFIX=/root/repos/Ros2-turtle/install/turtle_pkg
-Invoking command in '/root/repos/Ros2-turtle/build/turtle_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/repos/Ros2-turtle/build/turtle_pkg -- -j16 -l16
-Invoked command in '/root/repos/Ros2-turtle/build/turtle_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/repos/Ros2-turtle/build/turtle_pkg -- -j16 -l16
-Invoking command in '/root/repos/Ros2-turtle/build/turtle_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/repos/Ros2-turtle/build/turtle_pkg
-Invoked command in '/root/repos/Ros2-turtle/build/turtle_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/repos/Ros2-turtle/build/turtle_pkg
