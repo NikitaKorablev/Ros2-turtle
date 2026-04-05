@@ -1,6 +1,0 @@
-{
-  "package_name": "turtle_pkg",
-  "non_idl_tuples": [
-    "/root/repos/Ros2-turtle/turtle_pkg:srv/SpawnTurtle.srv"
-  ]
-}
